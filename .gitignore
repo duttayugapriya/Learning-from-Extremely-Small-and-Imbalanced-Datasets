@@ -41,10 +41,23 @@ ENV/
 data/raw/
 data/processed/
 
-# Ignore general data CSVs but track curated experiment result tables
+# Ignore general data CSVs but track curated experiment result & statistical tables
 *.csv
 !results/**/*.csv
 !results/*.csv
+!stats/**/*.csv
+!stats/*.csv
+
+# LaTeX temporary build artifacts (keep .tex source tables/manuscripts)
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
 
 # OS
 .DS_Store
@@ -57,7 +70,3 @@ Thumbs.db
 *.ntvs*
 *.njsproj
 *.sln
-
-# Results (large outputs — store in a separate results branch or DVC)
-results/figures/*.png
-results/figures/*.pdf

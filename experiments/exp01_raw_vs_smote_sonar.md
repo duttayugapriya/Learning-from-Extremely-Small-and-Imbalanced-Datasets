@@ -78,7 +78,7 @@ To investigate how classical, Bayesian, and tabular foundation models behave und
 
 ## Next Steps
 - **Uncertainty Quantification ([Experiment 02](./exp02_cross_conformal_sonar.md)):** Implement fold-safe Cross-Conformal Prediction to test whether distribution-free prediction sets can protect minority-class coverage despite high ECE.
-- **Multi-Dataset Scaling (Experiment 03):** Scale the pipeline across 5 naturally imbalanced OpenML benchmarks (`blood-transfusion`, `kc1`, `climate-crashes`, `pc1`, `ozone-8hr`) with larger frozen test sets and compare Marginal vs. Mondrian (class-conditional) conformal calibration.
+- **Multi-Dataset Scaling ([Experiment 03](./exp03_multidataset_mondrian_conformal.md)):** Scale the pipeline across 5 naturally imbalanced OpenML benchmarks (`blood-transfusion`, `kc1`, `climate-crashes`, `pc1`, `ozone-8hr`) and 5 natively tiny OpenML benchmarks with larger frozen test sets, comparing Marginal vs. Mondrian (class-conditional) conformal calibration.
 
 ---
 

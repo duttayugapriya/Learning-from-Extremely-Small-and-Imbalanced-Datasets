@@ -65,9 +65,9 @@ To test whether fold-safe marginal Cross-Conformal Prediction (target coverage $
 - **Small Test Minority Count:** The frozen Sonar test set contains only 5 minority instances, causing minority coverage estimates to step in increments of `0.20` per repeat.
 - **Single Dataset:** Multi-dataset validation is required to test whether the marginal coverage illusion holds across naturally imbalanced domains.
 
-## Next Steps (Phase 3 / Experiment 03)
-- **Implement Mondrian (Class-Conditional) Cross-Conformal Prediction:** Calibrate separate thresholds $\hat{q}_0, \hat{q}_1$ per class and empirically test the exact finite-sample feasibility threshold $n_1 \ge \lceil 1/\alpha - 1 \rceil = 9$ for $\alpha = 0.10$.
-- **Scale to 10 Additional OpenML Benchmarks:** Evaluate both a 5-dataset severe-skew learning-curve suite (`n = 20, 50, 100, 200`) and a 5-dataset natively tiny validation suite (`N = 100–306`), backed by paired Wilcoxon signed-rank and Friedman–Nemenyi statistical tests.
+## Next Steps ([Phase 3 / Experiment 03 — Completed](./exp03_multidataset_mondrian_conformal.md))
+- **Implement Mondrian (Class-Conditional) Cross-Conformal Prediction:** Calibrated separate thresholds $\hat{q}_0, \hat{q}_1$ per class and empirically verified the exact finite-sample feasibility threshold $n_1 \ge \lceil 1/\alpha - 1 \rceil = 9$ for $\alpha = 0.10$.
+- **Scale to 10 Additional OpenML Benchmarks:** Evaluated both a 5-dataset severe-skew learning-curve suite (`n = 20, 50, 100, 200`) and a 5-dataset natively tiny validation suite (`N = 100–306`), backed by paired Wilcoxon signed-rank and Friedman–Nemenyi statistical tests in [Experiment 03](./exp03_multidataset_mondrian_conformal.md).
 
 ---
 

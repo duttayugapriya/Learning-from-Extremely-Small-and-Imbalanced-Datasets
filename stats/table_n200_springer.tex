@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Cross-dataset performance at $n=200$ across five severely imbalanced OpenML benchmarks (mean $\pm$ std across datasets). Target conformal coverage $1-\alpha = 0.90$.}
+\label{tab:phase5_n200}
+\begin{tabular}{llccccc}
+\toprule
+Regime & Method & PR-AUC ($\uparrow$) & ECE ($\downarrow$) & Marg.\ Min.\ Cov. & Mond.\ Min.\ Cov. & Mond.\ Set Size \\
+\midrule
+RAW & TabPFN & 0.490 $\pm$ 0.212 & 0.035 $\pm$ 0.014 & 0.254 $\pm$ 0.248 & 0.956 $\pm$ 0.032 & 1.601 $\pm$ 0.060 \\
+ & LogReg & 0.482 $\pm$ 0.203 & 0.038 $\pm$ 0.023 & 0.210 $\pm$ 0.266 & 0.944 $\pm$ 0.035 & 1.577 $\pm$ 0.114 \\
+ & SVM & 0.433 $\pm$ 0.214 & 0.038 $\pm$ 0.019 & 0.232 $\pm$ 0.302 & 0.969 $\pm$ 0.025 & 1.735 $\pm$ 0.129 \\
+ & RF & 0.418 $\pm$ 0.086 & 0.037 $\pm$ 0.017 & 0.215 $\pm$ 0.289 & 0.967 $\pm$ 0.022 & 1.684 $\pm$ 0.085 \\
+ & GP & 0.306 $\pm$ 0.122 & 0.243 $\pm$ 0.173 & 0.304 $\pm$ 0.162 & 0.949 $\pm$ 0.040 & 1.728 $\pm$ 0.130 \\
+\midrule
+SMOTE & LogReg & 0.457 $\pm$ 0.212 & 0.197 $\pm$ 0.065 & 0.835 $\pm$ 0.098 & 0.946 $\pm$ 0.039 & 1.590 $\pm$ 0.085 \\
+ & TabPFN & 0.423 $\pm$ 0.135 & 0.074 $\pm$ 0.035 & 0.307 $\pm$ 0.371 & 0.956 $\pm$ 0.033 & 1.695 $\pm$ 0.075 \\
+ & SVM & 0.415 $\pm$ 0.200 & 0.119 $\pm$ 0.068 & 0.510 $\pm$ 0.441 & 0.953 $\pm$ 0.034 & 1.610 $\pm$ 0.163 \\
+ & RF & 0.407 $\pm$ 0.174 & 0.136 $\pm$ 0.031 & 0.607 $\pm$ 0.229 & 0.970 $\pm$ 0.021 & 1.681 $\pm$ 0.090 \\
+ & GP & 0.331 $\pm$ 0.119 & 0.307 $\pm$ 0.111 & 0.891 $\pm$ 0.074 & 0.960 $\pm$ 0.044 & 1.675 $\pm$ 0.108 \\
+\bottomrule
+\end{tabular}
+\end{table}
